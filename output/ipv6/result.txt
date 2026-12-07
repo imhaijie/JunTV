@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-11-30 16:03:18,http://183.10.180.133:212/tsfile/live/1035_1.m3u8
+2026-12-07 15:53:36,http://183.10.180.133:212/tsfile/live/1035_1.m3u8
 
 🍄┃广东频道,#genre#
 广州综合,http://183.10.180.133:212/tsfile/live/1035_1.m3u8
@@ -583,6 +583,8 @@ Viu6,http://xsmt.ccwu.cc/xsmt/smt.php?id=2469
 公视,https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
 公视,https://hls-gateway.vpstv.net/streams/476984.m3u8
 公视,http://free.cnlive.club/channel/3b838b0c/index.m3u8
+公视,https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8
+公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 民视,https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
 民视,https://live.catvod.com/live.php?id=ftvhd_taiwan
 民视,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv002
@@ -656,6 +658,7 @@ TVBS欢乐,https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
 TVBS欢乐,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
 TVBS欢乐,https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv068
 TVBS欢乐,http://4gtv.cnlive.club/channel/498f035d/index.m3u8?q=1782639885837
+TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
 寰宇新聞台,https://php.946985.filegear-sg.me/mytv265.php?id=CJTV
 寰宇新聞台,https://www.youtube.com/watch?v=6IquAgfvYmc
 寰宇新聞台,https://www.youtube.com/watch?v=Ej3LQM_lTEw
